@@ -10,6 +10,9 @@
 - React
 - Node.js / Express
 - Git and github
+## Live Demo
+
+[View My Portfolio](https://gracewambui0432.github.io/iyf-s12-week-03-gracewambui0432/)
 
 ## Skills - Week 1 to 12
 
