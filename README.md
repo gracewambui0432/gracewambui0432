@@ -53,7 +53,8 @@ Week 12: Deployment & Final Project
 Full-Stack Integration, Auth Context, CORS, Env Variables
 Deploy Backend to Render, Deploy Frontend to Vercel
 Health Check, Final Polish, Presentation
-Tech Stack
+
+## Tech Stack
 Frontend: React, Vite, React Router, HTML, CSS, JavaScript
 Backend: Node.js, Express
 Database: MongoDB, Mongoose, SQLite
